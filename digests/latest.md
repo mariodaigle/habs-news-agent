@@ -1,33 +1,28 @@
-# Habs Digest — 2026-12-02 (evening)
+# Habs Digest — 2026-12-03 (morning)
 
-_Generated 2026-12-02T15:52:23Z_
+_Generated 2026-12-03T13:01:05Z_
 
-_Standing: 14-9-5, 33 pts, 28 GP, conf rank 7, streak OT1 (most recent record on file -- may be last completed season's final if the new season hasn't started yet; cross-check the date)_
-
-### Game Recap & Performance
-- [Laval @ Syracuse recap & highlights: Kaapo Kähkönen’s gem nets the Rocket a point in OT loss](https://www.habseyesontheprize.com/laval-rocket-syracuse-crunchs-2026-11-29-recap-score-highlights-kaapo-kahkonens-gem-nets-the-rocket-a-point-in-ot-loss-tyler-thorpe/) — Habs Eyes on the Prize
+_Standing: 14-10-5, 33 pts, 29 GP, conf rank 7, streak L1 (most recent record on file -- may be last completed season's final if the new season hasn't started yet; cross-check the date)_
 
 ### Trades & Roster Moves
-- [If the Montreal Canadiens want to be contenders, they need to start acting like it](https://www.habseyesontheprize.com/montreal-canadiens-want-to-be-contenders-they-need-to-start-acting-like-it-larkin-trade-playoffs/) — Habs Eyes on the Prize
-- [Brett Berard Traded to the Rocket](https://www.yardbarker.com/nhl/articles/brett_berard_traded_to_the_rocket/s1_17387_44652366) — Yardbarker
-- [Dylan Larkin Trade: Geoff Molson Was Involved in the Decision](https://www.yardbarker.com/nhl/articles/dylan_larkin_trade_geoff_molson_was_involved_in_the_decision/s1_17387_44649915) — Yardbarker
+- [Josh Anderson to return vs. Tampa, Brett Berard sent down, Lucas Condotta on waivers](https://www.habseyesontheprize.com/josh-anderson-to-return-vs-tampa-brett-berard-sent-down-lineup-news-injury/) — Habs Eyes on the Prize
+- [Should the Red Wings match Kraken's offer sheet for Simon Edvinsson?](https://www.yardbarker.com/nhl/articles/should_the_red_wings_match_krakens_offer_sheet_for_simon_edvinsson/s1_13132_44655498) — Yardbarker
+- [Canadiens Place Lucas Condotta On Waivers](https://www.yardbarker.com/nhl/articles/canadiens_place_lucas_condotta_on_waivers/s1_14825_44654747) — Yardbarker
+- [Are the Canadiens Already Worried About Dylan Larkin?](https://www.yardbarker.com/nhl/articles/are_the_canadiens_already_worried_about_dylan_larkin/s1_16454_44653115) — Yardbarker
 
 ### Injuries & Lineup
 - [Canadiens @ Mammoth: Game thread, lines, and how to watch](https://www.habseyesontheprize.com/canadiens-mammoth-2026-11-30-game-thread-lines-and-how-to-watch-tv-listings-online-stream/) — Habs Eyes on the Prize
-- [David Reinbacher: A Ray of Hope on a Difficult Journey](https://www.yardbarker.com/nhl/articles/david_reinbacher_a_ray_of_hope_on_a_difficult_journey/s1_17387_44646657) — Yardbarker
-
-### Prospects & Laval Rocket (AHL)
-- [Alexander Zharovsky is heading to the KHL All-Star Game](https://www.yardbarker.com/nhl/articles/alexander_zharovsky_is_heading_to_the_khl_all_star_game/s1_17387_44652489) — Yardbarker
+- [Injury-riddled Lightning edge Canadiens with third-period tally](https://www.yardbarker.com/nhl/articles/injury_riddled_lightning_edge_canadiens_with_third_period_tally/s1_17050_44656128) — Yardbarker
 
 ### Other Habs News
+- [Thursday Habs Headlines: Reinbacher and Xhekaj bright spots in current skid](https://www.habseyesontheprize.com/habs-headlines-david-reinbacher-and-arber-xhekaj-bright-spots-in-current-skid-dylan-larkin-kaiden-guhle-jacob-fowler-molson-cup-simon-edvinsson-offer-sheet-pwhl-season/) — Habs Eyes on the Prize
+- [Canadiens vs. Lightning Top Six Minutes: Montreal falls to Tampa Bay’s replacements](https://www.habseyesontheprize.com/canadiens-lightning-2026-12-02-top-six-minutes-recap-3-stars-juraj-slafkovsky-goal-lucas-mercuri-sam-o-reilly/) — Habs Eyes on the Prize
+- [Canadiens vs. Lightning: Game thread, lines, and how to watch](https://www.habseyesontheprize.com/canadiens-lightning-2026-12-02-game-thread-lines-and-how-to-watch-tv-listings-online-stream/) — Habs Eyes on the Prize
 - [Montreal Canadiens Organizational Players of  November](https://www.habseyesontheprize.com/montreal-canadiens-organizational-players-of-november-lane-hutson-arber-xhekaj-hunter-mckown-alexander-zharovsky-logan-sawyer/) — Habs Eyes on the Prize
 - [Canadiens vs. Lightning: Game preview, start time, Tale of the Tape, and how to watch](https://www.habseyesontheprize.com/canadiens-lightning-2026-12-02-game-preview-start-time-tale-of-the-tape-and-how-to-watch-tv-listings/) — Habs Eyes on the Prize
 - [Wednesday Habs Headlines: David Reinbacher aims to make an impact](https://www.habseyesontheprize.com/montreal-canadiens-news-david-reinbacher-confidence-simon-edvinsson-offer-sheet-seattle-kraken-detroit-red-wings-goal-scoring-dylan-larkin-trade-martin-st-louis-bryce-pickford-laval-rocket/) — Habs Eyes on the Prize
 - [Tuesday Habs Headlines: Demidov Returns](https://www.habseyesontheprize.com/habs-headlines-demidov-returns-marie-philip-poulin-victoire-captain-simon-edvinsson-red-wings-michkov-flyers-situation/) — Habs Eyes on the Prize
 - [Canadiens @ Mammoth Top Six Minutes: Montreal finishes three-game trip with two goals](https://www.habseyesontheprize.com/canadiens-mammoth-2026-12-01-top-six-minutes-recap-3-stars-montreal-finishes-three-game-trip-with-two-goals-jacob-fowler-ivan-demidov-return/) — Habs Eyes on the Prize
-- [Canadiens @ Mammoth: Game preview, start time, Tale of the Tape, and how to watch](https://www.habseyesontheprize.com/canadiens-mammoth-2026-11-30-game-preview-start-time-tale-of-the-tape-and-how-to-watch-tv-listings/) — Habs Eyes on the Prize
-- [Monday Habs Headlines: Juraj Slafkovský’s demotion could be to his benefit](https://www.habseyesontheprize.com/montreal-canadiens-news-juraj-slafkovsky-power-play-demotion-top-six-ivan-demidov-practice-martin-st-louis-video-celine-dion-las-vegas-visit-rick-bowness-illness-chicago-blackhawks-winning-streak/) — Habs Eyes on the Prize
-- [Tampa Bay Lightning Visit Montreal Canadiens on Wednesday](https://www.yardbarker.com/nhl/articles/tampa_bay_lightning_visit_montreal_canadiens_on_wednesday/s1_17668_44651248) — Yardbarker
 
 
 
