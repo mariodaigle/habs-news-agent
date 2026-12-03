@@ -1,17 +1,17 @@
-# Habs Digest — 2026-12-03 (morning)
+# Habs Digest — 2026-12-03 (evening)
 
-_Generated 2026-12-03T13:01:05Z_
+_Generated 2026-12-03T20:21:58Z_
 
 _Standing: 14-10-5, 33 pts, 29 GP, conf rank 7, streak L1 (most recent record on file -- may be last completed season's final if the new season hasn't started yet; cross-check the date)_
 
 ### Trades & Roster Moves
 - [Josh Anderson to return vs. Tampa, Brett Berard sent down, Lucas Condotta on waivers](https://www.habseyesontheprize.com/josh-anderson-to-return-vs-tampa-brett-berard-sent-down-lineup-news-injury/) — Habs Eyes on the Prize
 - [Should the Red Wings match Kraken's offer sheet for Simon Edvinsson?](https://www.yardbarker.com/nhl/articles/should_the_red_wings_match_krakens_offer_sheet_for_simon_edvinsson/s1_13132_44655498) — Yardbarker
-- [Canadiens Place Lucas Condotta On Waivers](https://www.yardbarker.com/nhl/articles/canadiens_place_lucas_condotta_on_waivers/s1_14825_44654747) — Yardbarker
-- [Are the Canadiens Already Worried About Dylan Larkin?](https://www.yardbarker.com/nhl/articles/are_the_canadiens_already_worried_about_dylan_larkin/s1_16454_44653115) — Yardbarker
 
 ### Injuries & Lineup
 - [Canadiens @ Mammoth: Game thread, lines, and how to watch](https://www.habseyesontheprize.com/canadiens-mammoth-2026-11-30-game-thread-lines-and-how-to-watch-tv-listings-online-stream/) — Habs Eyes on the Prize
+- [Hockey World Reacts to NHL Fining Arber Xhekaj for Hit on O’Reilly](https://www.yardbarker.com/nhl/articles/hockey_world_reacts_to_nhl_fining_arber_xhekaj_for_hit_on_oreilly/s1_16454_44658431) — Yardbarker
+- [Canadiens Seek to Follow in Footsteps of Successful Decembers Past](https://www.yardbarker.com/nhl/articles/canadiens_seek_to_follow_in_footsteps_of_successful_decembers_past/s1_16448_44657680) — Yardbarker
 - [Injury-riddled Lightning edge Canadiens with third-period tally](https://www.yardbarker.com/nhl/articles/injury_riddled_lightning_edge_canadiens_with_third_period_tally/s1_17050_44656128) — Yardbarker
 
 ### Other Habs News
