@@ -1,11 +1,16 @@
-# Habs Digest — 2026-12-04 (morning)
+# Habs Digest — 2026-12-04 (evening)
 
-_Generated 2026-12-04T19:31:16Z_
+_Generated 2026-12-05T02:10:01Z_
 
 _Standing: 14-10-5, 33 pts, 29 GP, conf rank 8, streak L1 (most recent record on file -- may be last completed season's final if the new season hasn't started yet; cross-check the date)_
 
+### Game Recap & Performance
+- [Montreal Victoire set 2026-27 season-opening roster, Poulin ruled out for the year](https://www.habseyesontheprize.com/montreal-victoire-set-2026-27-season-opening-roster-pwhl-poulin-ltir-injuries/) — Habs Eyes on the Prize
+
 ### Trades & Roster Moves
 - [Josh Anderson to return vs. Tampa, Brett Berard sent down, Lucas Condotta on waivers](https://www.habseyesontheprize.com/josh-anderson-to-return-vs-tampa-brett-berard-sent-down-lineup-news-injury/) — Habs Eyes on the Prize
+- ['Failing to win the Cup (soon) would be a historic failure for the CH' — Sid Seixeiro](https://www.yardbarker.com/nhl/articles/failing_to_win_the_cup_soon_would_be_a_historic_failure_for_the_ch_sid_seixeiro/s1_17387_44665712) — Yardbarker
+- [Here’s what will help Dylan Larkin feel better](https://www.yardbarker.com/nhl/articles/heres_what_will_help_dylan_larkin_feel_better/s1_17387_44664902) — Yardbarker
 - [Canadiens Trade Package for William Nylander — Would You Accept?](https://www.yardbarker.com/nhl/articles/canadiens_trade_package_for_william_nylander_would_you_accept/s1_16454_44663664) — Yardbarker
 
 ### Other Habs News
