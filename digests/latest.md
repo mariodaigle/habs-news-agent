@@ -1,26 +1,26 @@
-# Habs Digest — 2026-12-08 (evening)
+# Habs Digest — 2026-12-08 (morning)
 
-_Generated 2026-12-08T06:36:14Z_
+_Generated 2026-12-08T22:09:26Z_
 
 _Standing: 15-11-5, 35 pts, 31 GP, conf rank 7, streak L1 (most recent record on file -- may be last completed season's final if the new season hasn't started yet; cross-check the date)_
 
+### Game Recap & Performance
+- [Cole Hutson Is Dominating His Rookie Year](https://www.yardbarker.com/nhl/articles/cole_hutson_is_dominating_his_rookie_year/s1_14825_44681932) — Yardbarker
+
 ### Trades & Roster Moves
-- [Arber Xhekaj: His decision to sign a one-year contract is paying off](https://www.yardbarker.com/nhl/articles/arber_xhekaj_his_decision_to_sign_a_one_year_contract_is_paying_off/s1_17387_44680323) — Yardbarker
-- [Dylan Larkin Has Put Unexpected Trade Pressure on the Canadiens](https://www.yardbarker.com/nhl/articles/dylan_larkin_has_put_unexpected_trade_pressure_on_the_canadiens/s1_16454_44679399) — Yardbarker
+- [Puck Links: Caufield’s Struggles; Cole Hutson; NHL Trade Rumors](https://www.yardbarker.com/nhl/articles/puck_links_caufields_struggles_cole_hutson_nhl_trade_rumors/s1_17468_44681843) — Yardbarker
 
 ### Injuries & Lineup
+- [Canadiens: Ten Reasons to Be Optimistic, Ten Reasons to Be Worried](https://www.yardbarker.com/nhl/articles/canadiens_ten_reasons_to_be_optimistic_ten_reasons_to_be_worried/s1_17387_44683066) — Yardbarker
+- [Ivan Demidov is a question mark for tonight’s game: concern is growing](https://www.yardbarker.com/nhl/articles/ivan_demidov_is_a_question_mark_for_tonights_game_concern_is_growing/s1_17387_44682858) — Yardbarker
 - [Return to Laval: Not a Bad Thing for Reinbacher, According to Two Scouts](https://www.yardbarker.com/nhl/articles/return_to_laval_not_a_bad_thing_for_reinbacher_according_to_two_scouts/s1_17387_44680477) — Yardbarker
-- [2026 Playoffs: Noah Dobson was in so much pain that he couldn’t lace up his skates](https://www.yardbarker.com/nhl/articles/2026_playoffs_noah_dobson_was_in_so_much_pain_that_he_couldnt_lace_up_his_skates/s1_17387_44679552) — Yardbarker
-
-### Prospects & Laval Rocket (AHL)
-- ['David Reinbacher looked just like Larry Robinson this past weekend.'](https://www.yardbarker.com/nhl/articles/david_reinbacher_looked_just_like_larry_robinson_this_past_weekend/s1_17387_44679775) — Yardbarker
 
 ### Other Habs News
-- [Jakub Dobes hasn’t received any offensive support for a month](https://www.yardbarker.com/nhl/articles/jakub_dobes_hasnt_received_any_offensive_support_for_a_month/s1_17387_44680109) — Yardbarker
-- [Lariviere: Cole Caufield Needs To Be Dangerous Again](https://www.yardbarker.com/nhl/articles/lariviere_cole_caufield_needs_to_be_dangerous_again/s1_17468_44679594) — Yardbarker
-- [Two NHL players would like to remove the Canadiens from the league](https://www.yardbarker.com/nhl/articles/two_nhl_players_would_like_to_remove_the_canadiens_from_the_league/s1_17387_44679180) — Yardbarker
-- [No goals in 17 games: Alexandre Texier’s performance is starting to be a cause for concern](https://www.yardbarker.com/nhl/articles/no_goals_in_17_games_alexandre_texiers_performance_is_starting_to_be_a_cause_for_concern/s1_17387_44678890) — Yardbarker
-- [The Montreal Canadiens Have Lost Their Offensive Identity](https://www.yardbarker.com/nhl/articles/the_montreal_canadiens_have_lost_their_offensive_identity/s1_17659_44678711) — Yardbarker
+- [Several people have spoken out in defense of Dylan Larkin](https://www.yardbarker.com/nhl/articles/several_people_have_spoken_out_in_defense_of_dylan_larkin/s1_17387_44683946) — Yardbarker
+- [The Plan with Reinbacher, Tough Times for Dach, and McDavid’s Crazy Season](https://www.yardbarker.com/nhl/articles/the_plan_with_reinbacher_tough_times_for_dach_and_mcdavids_crazy_season/s1_17387_44683547) — Yardbarker
+- [David Reinbacher and Kaiden Guhle are expected to play tonight](https://www.yardbarker.com/nhl/articles/david_reinbacher_and_kaiden_guhle_are_expected_to_play_tonight/s1_17387_44682615) — Yardbarker
+- [Jakub Dobes does everything a goalie coach hates](https://www.yardbarker.com/nhl/articles/jakub_dobes_does_everything_a_goalie_coach_hates/s1_17387_44682323) — Yardbarker
+- [David Reinbacher could be let go for salary-related reasons](https://www.yardbarker.com/nhl/articles/david_reinbacher_could_be_let_go_for_salary_related_reasons/s1_17387_44682077) — Yardbarker
 
 
 
