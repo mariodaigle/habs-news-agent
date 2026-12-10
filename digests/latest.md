@@ -1,22 +1,21 @@
-# Habs Digest — 2026-12-09 (evening)
+# Habs Digest — 2026-12-09 (morning)
 
-_Generated 2026-12-09T04:26:45Z_
+_Generated 2026-12-10T01:12:03Z_
 
 _Standing: 15-12-5, 35 pts, 32 GP, conf rank 7, streak L2 (most recent record on file -- may be last completed season's final if the new season hasn't started yet; cross-check the date)_
 
 ### Injuries & Lineup
-- [(Another) loss marked by a lack of discipline for the Canadiens](https://www.yardbarker.com/nhl/articles/another_loss_marked_by_a_lack_of_discipline_for_the_canadiens/s1_17387_44685557) — Yardbarker
-- [Canadiens: Ten Reasons to Be Optimistic, Ten Reasons to Be Worried](https://www.yardbarker.com/nhl/articles/canadiens_ten_reasons_to_be_optimistic_ten_reasons_to_be_worried/s1_17387_44683066) — Yardbarker
-- [Ivan Demidov is a question mark for tonight’s game: concern is growing](https://www.yardbarker.com/nhl/articles/ivan_demidov_is_a_question_mark_for_tonights_game_concern_is_growing/s1_17387_44682858) — Yardbarker
+- [Martin St. Louis On Ivan Demidov: ‘We Don’t Know If It’s A Setback Yet’](https://www.yardbarker.com/nhl/articles/martin_st_louis_on_ivan_demidov_we_dont_know_if_its_a_setback_yet/s1_17468_44688896) — Yardbarker
 
 ### Other Habs News
-- [Dylan Larkin (finally) scores his first goal with the Canadiens](https://www.yardbarker.com/nhl/articles/dylan_larkin_finally_scores_his_first_goal_with_the_canadiens/s1_17387_44685253) — Yardbarker
-- [Cole Hutson is about to take the Calder Trophy away from Jacob Fowler](https://www.yardbarker.com/nhl/articles/cole_hutson_is_about_to_take_the_calder_trophy_away_from_jacob_fowler/s1_17387_44684660) — Yardbarker
-- [Several people have spoken out in defense of Dylan Larkin](https://www.yardbarker.com/nhl/articles/several_people_have_spoken_out_in_defense_of_dylan_larkin/s1_17387_44683946) — Yardbarker
-- [The Plan with Reinbacher, Tough Times for Dach, and McDavid’s Crazy Season](https://www.yardbarker.com/nhl/articles/the_plan_with_reinbacher_tough_times_for_dach_and_mcdavids_crazy_season/s1_17387_44683547) — Yardbarker
-- [David Reinbacher and Kaiden Guhle are expected to play tonight](https://www.yardbarker.com/nhl/articles/david_reinbacher_and_kaiden_guhle_are_expected_to_play_tonight/s1_17387_44682615) — Yardbarker
-- [Jakub Dobes does everything a goalie coach hates](https://www.yardbarker.com/nhl/articles/jakub_dobes_does_everything_a_goalie_coach_hates/s1_17387_44682323) — Yardbarker
-- [David Reinbacher could be let go for salary-related reasons](https://www.yardbarker.com/nhl/articles/david_reinbacher_could_be_let_go_for_salary_related_reasons/s1_17387_44682077) — Yardbarker
+- [It’s time for Martin St-Louis to show more emotion](https://www.yardbarker.com/nhl/articles/its_time_for_martin_st_louis_to_show_more_emotion/s1_17387_44689645) — Yardbarker
+- [Lariviere: Martin St. Louis Shouldn’t Shoulder All The Blame For Slump](https://www.yardbarker.com/nhl/articles/lariviere_martin_st_louis_shouldnt_shoulder_all_the_blame_for_slump/s1_17468_44689478) — Yardbarker
+- [Lariviere: Martin St. Louis Is Facing His Biggest Test Yet With Canadiens](https://www.yardbarker.com/nhl/articles/lariviere_martin_st_louis_is_facing_his_biggest_test_yet_with_canadiens/s1_17468_44689393) — Yardbarker
+- [Several NHL players want to see Jakub Dobes get into a fight](https://www.yardbarker.com/nhl/articles/several_nhl_players_want_to_see_jakub_dobes_get_into_a_fight/s1_17387_44689349) — Yardbarker
+- [Dylan Larkin, Canadiens out to reverse course against Ducks](https://www.yardbarker.com/nhl/articles/dylan_larkin_canadiens_out_to_reverse_course_against_ducks/s1_17050_44689344) — Yardbarker
+- ['Don’t be surprised if Ivan Demidov has a high ankle sprain.'](https://www.yardbarker.com/nhl/articles/dont_be_surprised_if_ivan_demidov_has_a_high_ankle_sprain/s1_17387_44688736) — Yardbarker
+- [Ivan Demidov: The Canadian can’t say whether he’s taken a step back](https://www.yardbarker.com/nhl/articles/ivan_demidov_the_canadian_cant_say_whether_hes_taken_a_step_back/s1_17387_44688316) — Yardbarker
+- [The Canadiens have shifted their focus: survival rather than advancement](https://www.yardbarker.com/nhl/articles/the_canadiens_have_shifted_their_focus_survival_rather_than_advancement/s1_17387_44687995) — Yardbarker
 
 
 
