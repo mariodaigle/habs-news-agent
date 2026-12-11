@@ -1,10 +1,11 @@
-# Habs Digest — 2026-12-10 (morning)
+# Habs Digest — 2026-12-11 (evening)
 
-_Generated 2026-12-11T03:59:46Z_
+_Generated 2026-12-11T09:55:19Z_
 
 _Standing: 15-12-6, 36 pts, 33 GP, conf rank 7, streak OT1 (most recent record on file -- may be last completed season's final if the new season hasn't started yet; cross-check the date)_
 
-**Ducks 4 @ Canadiens 3 (final) at Centre Bell**
+### Game Recap & Performance
+- [Canadiens Postgame: Sennecke Leads Ducks To 4-3 OT Win Over Habs](https://www.yardbarker.com/nhl/articles/canadiens_postgame_sennecke_leads_ducks_to_4_3_ot_win_over_habs/s1_17468_44695618) — Yardbarker
 
 ### Trades & Roster Moves
 - ['Noah Dobson is unavailable'](https://www.yardbarker.com/nhl/articles/noah_dobson_is_unavailable/s1_17387_44693421) — Yardbarker
@@ -22,7 +23,6 @@ _Standing: 15-12-6, 36 pts, 33 GP, conf rank 7, streak OT1 (most recent record o
 - [Josh Anderson holds his own against the brother of a UFC fighter](https://www.yardbarker.com/nhl/articles/josh_anderson_holds_his_own_against_the_brother_of_a_ufc_fighter/s1_17387_44694975) — Yardbarker
 - [David Ettedgui believes the Canadiens will soon be the hottest team](https://www.yardbarker.com/nhl/articles/david_ettedgui_believes_the_canadiens_will_soon_be_the_hottest_team/s1_17387_44694733) — Yardbarker
 - [Changes: Martin St-Louis Needs to Learn from Scotty Bowman](https://www.yardbarker.com/nhl/articles/changes_martin_st_louis_needs_to_learn_from_scotty_bowman/s1_17387_44694465) — Yardbarker
-- [Canadiens’ Process Means Nothing Without Actual Wins](https://www.yardbarker.com/nhl/articles/canadiens_process_means_nothing_without_actual_wins/s1_16448_44692953) — Yardbarker
 
 
 
