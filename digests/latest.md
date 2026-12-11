@@ -1,24 +1,28 @@
-# Habs Digest — 2026-12-10 (evening)
+# Habs Digest — 2026-12-10 (morning)
 
-_Generated 2026-12-10T08:39:59Z_
+_Generated 2026-12-11T03:59:46Z_
 
-_Standing: 15-12-5, 35 pts, 32 GP, conf rank 7, streak L2 (most recent record on file -- may be last completed season's final if the new season hasn't started yet; cross-check the date)_
+_Standing: 15-12-6, 36 pts, 33 GP, conf rank 7, streak OT1 (most recent record on file -- may be last completed season's final if the new season hasn't started yet; cross-check the date)_
+
+**Ducks 4 @ Canadiens 3 (final) at Centre Bell**
 
 ### Trades & Roster Moves
-- [The CH remains aggressive in the trade market, according to Elliotte Friedman](https://www.yardbarker.com/nhl/articles/the_ch_remains_aggressive_in_the_trade_market_according_to_elliotte_friedman/s1_17387_44690083) — Yardbarker
-- [Cole Hutson has outperformed the entire Habs offense since the acquisition of Dylan Larkin](https://www.yardbarker.com/nhl/articles/cole_hutson_has_outperformed_the_entire_habs_offense_since_the_acquisition_of_dylan_larkin/s1_17387_44689846) — Yardbarker
+- ['Noah Dobson is unavailable'](https://www.yardbarker.com/nhl/articles/noah_dobson_is_unavailable/s1_17387_44693421) — Yardbarker
 
 ### Injuries & Lineup
-- [Martin St. Louis On Ivan Demidov: ‘We Don’t Know If It’s A Setback Yet’](https://www.yardbarker.com/nhl/articles/martin_st_louis_on_ivan_demidov_we_dont_know_if_its_a_setback_yet/s1_17468_44688896) — Yardbarker
+- [Mike Matheson In; David Reinbacher Out vs Ducks](https://www.yardbarker.com/nhl/articles/mike_matheson_in_david_reinbacher_out_vs_ducks/s1_17468_44693689) — Yardbarker
+- [The CH places Zachary Bolduc on the injured list](https://www.yardbarker.com/nhl/articles/the_ch_places_zachary_bolduc_on_the_injured_list/s1_17387_44693596) — Yardbarker
+- [Canadiens Activate Mike Matheson From LTIR](https://www.yardbarker.com/nhl/articles/canadiens_activate_mike_matheson_from_ltir/s1_14825_44693333) — Yardbarker
+
+### Prospects & Laval Rocket (AHL)
+- [2026 Draft: Jakub Dobes Skewed the Canadiens’ Evaluation, According to Éric Bélanger](https://www.yardbarker.com/nhl/articles/2026_draft_jakub_dobes_skewed_the_canadiens_evaluation_according_to_ric_blanger/s1_17387_44694046) — Yardbarker
 
 ### Other Habs News
-- [Lariviere: Martin St. Louis Is Not The Main Issue For The Montreal Canadiens](https://www.yardbarker.com/nhl/articles/lariviere_martin_st_louis_is_not_the_main_issue_for_the_montreal_canadiens/s1_17468_44690290) — Yardbarker
-- [Dylan Larkin’s leadership is more important than ever for the Habs](https://www.yardbarker.com/nhl/articles/dylan_larkins_leadership_is_more_important_than_ever_for_the_habs/s1_17387_44690004) — Yardbarker
-- [It’s time for Martin St-Louis to show more emotion](https://www.yardbarker.com/nhl/articles/its_time_for_martin_st_louis_to_show_more_emotion/s1_17387_44689645) — Yardbarker
-- [Lariviere: Martin St. Louis Shouldn’t Shoulder All The Blame For Slump](https://www.yardbarker.com/nhl/articles/lariviere_martin_st_louis_shouldnt_shoulder_all_the_blame_for_slump/s1_17468_44689478) — Yardbarker
-- [Lariviere: Martin St. Louis Is Facing His Biggest Test Yet With Canadiens](https://www.yardbarker.com/nhl/articles/lariviere_martin_st_louis_is_facing_his_biggest_test_yet_with_canadiens/s1_17468_44689393) — Yardbarker
-- [Several NHL players want to see Jakub Dobes get into a fight](https://www.yardbarker.com/nhl/articles/several_nhl_players_want_to_see_jakub_dobes_get_into_a_fight/s1_17387_44689349) — Yardbarker
-- [Dylan Larkin, Canadiens out to reverse course against Ducks](https://www.yardbarker.com/nhl/articles/dylan_larkin_canadiens_out_to_reverse_course_against_ducks/s1_17050_44689344) — Yardbarker
+- [Canadiens D Lane Hutson continues historic start to career by joining rare list](https://www.yardbarker.com/nhl/articles/canadiens_d_lane_hutson_continues_historic_start_to_career_by_joining_rare_list/s1_13132_44694990) — Yardbarker
+- [Josh Anderson holds his own against the brother of a UFC fighter](https://www.yardbarker.com/nhl/articles/josh_anderson_holds_his_own_against_the_brother_of_a_ufc_fighter/s1_17387_44694975) — Yardbarker
+- [David Ettedgui believes the Canadiens will soon be the hottest team](https://www.yardbarker.com/nhl/articles/david_ettedgui_believes_the_canadiens_will_soon_be_the_hottest_team/s1_17387_44694733) — Yardbarker
+- [Changes: Martin St-Louis Needs to Learn from Scotty Bowman](https://www.yardbarker.com/nhl/articles/changes_martin_st_louis_needs_to_learn_from_scotty_bowman/s1_17387_44694465) — Yardbarker
+- [Canadiens’ Process Means Nothing Without Actual Wins](https://www.yardbarker.com/nhl/articles/canadiens_process_means_nothing_without_actual_wins/s1_16448_44692953) — Yardbarker
 
 
 
