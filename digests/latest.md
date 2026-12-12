@@ -1,28 +1,22 @@
-# Habs Digest — 2026-12-11 (evening)
+# Habs Digest — 2026-12-11 (morning)
 
-_Generated 2026-12-11T09:55:19Z_
+_Generated 2026-12-12T03:52:13Z_
 
 _Standing: 15-12-6, 36 pts, 33 GP, conf rank 7, streak OT1 (most recent record on file -- may be last completed season's final if the new season hasn't started yet; cross-check the date)_
 
-### Game Recap & Performance
-- [Canadiens Postgame: Sennecke Leads Ducks To 4-3 OT Win Over Habs](https://www.yardbarker.com/nhl/articles/canadiens_postgame_sennecke_leads_ducks_to_4_3_ot_win_over_habs/s1_17468_44695618) — Yardbarker
-
-### Trades & Roster Moves
-- ['Noah Dobson is unavailable'](https://www.yardbarker.com/nhl/articles/noah_dobson_is_unavailable/s1_17387_44693421) — Yardbarker
-
 ### Injuries & Lineup
-- [Mike Matheson In; David Reinbacher Out vs Ducks](https://www.yardbarker.com/nhl/articles/mike_matheson_in_david_reinbacher_out_vs_ducks/s1_17468_44693689) — Yardbarker
-- [The CH places Zachary Bolduc on the injured list](https://www.yardbarker.com/nhl/articles/the_ch_places_zachary_bolduc_on_the_injured_list/s1_17387_44693596) — Yardbarker
-- [Canadiens Activate Mike Matheson From LTIR](https://www.yardbarker.com/nhl/articles/canadiens_activate_mike_matheson_from_ltir/s1_14825_44693333) — Yardbarker
-
-### Prospects & Laval Rocket (AHL)
-- [2026 Draft: Jakub Dobes Skewed the Canadiens’ Evaluation, According to Éric Bélanger](https://www.yardbarker.com/nhl/articles/2026_draft_jakub_dobes_skewed_the_canadiens_evaluation_according_to_ric_blanger/s1_17387_44694046) — Yardbarker
+- [The Laval Rocket lose Bryce Pickford (and the game)](https://www.yardbarker.com/nhl/articles/the_laval_rocket_lose_bryce_pickford_and_the_game/s1_17387_44700281) — Yardbarker
+- [Ivan Demidov won’t play tomorrow: the mystery continues](https://www.yardbarker.com/nhl/articles/ivan_demidov_wont_play_tomorrow_the_mystery_continues/s1_17387_44698383) — Yardbarker
 
 ### Other Habs News
-- [Canadiens D Lane Hutson continues historic start to career by joining rare list](https://www.yardbarker.com/nhl/articles/canadiens_d_lane_hutson_continues_historic_start_to_career_by_joining_rare_list/s1_13132_44694990) — Yardbarker
-- [Josh Anderson holds his own against the brother of a UFC fighter](https://www.yardbarker.com/nhl/articles/josh_anderson_holds_his_own_against_the_brother_of_a_ufc_fighter/s1_17387_44694975) — Yardbarker
-- [David Ettedgui believes the Canadiens will soon be the hottest team](https://www.yardbarker.com/nhl/articles/david_ettedgui_believes_the_canadiens_will_soon_be_the_hottest_team/s1_17387_44694733) — Yardbarker
-- [Changes: Martin St-Louis Needs to Learn from Scotty Bowman](https://www.yardbarker.com/nhl/articles/changes_martin_st_louis_needs_to_learn_from_scotty_bowman/s1_17387_44694465) — Yardbarker
+- [Cole Hutson could take the Calder Trophy away from Jacob Fowler—and also cost the Canadiens a playoff spot](https://www.yardbarker.com/nhl/articles/cole_hutson_could_take_the_calder_trophy_away_from_jacob_fowlerand_also_cost_the_canadiens_a_playoff_spot/s1_17387_44700004) — Yardbarker
+- [Three legitimate wins in 26 games: The Bell Centre is no longer a fortress](https://www.yardbarker.com/nhl/articles/three_legitimate_wins_in_26_games_the_bell_centre_is_no_longer_a_fortress/s1_17387_44699471) — Yardbarker
+- [Lariviere: Juraj Slafkovsky Slowly Getting Back On Track](https://www.yardbarker.com/nhl/articles/lariviere_juraj_slafkovsky_slowly_getting_back_on_track/s1_17468_44699459) — Yardbarker
+- [CH: The players (especially Caufield) should have responded better to Larkin’s acquisition](https://www.yardbarker.com/nhl/articles/ch_the_players_especially_caufield_should_have_responded_better_to_larkins_acquisition/s1_17387_44699135) — Yardbarker
+- [Fresh off uprising, Jackets bid to take down reeling Canadiens](https://www.yardbarker.com/nhl/articles/fresh_off_uprising_jackets_bid_to_take_down_reeling_canadiens/s1_17050_44698996) — Yardbarker
+- [Reviews: Phillip Danault Comes to Martin St-Louis’s Defense](https://www.yardbarker.com/nhl/articles/reviews_phillip_danault_comes_to_martin_st_louiss_defense/s1_17387_44698712) — Yardbarker
+- [The losses keep coming for the Montreal Canadiens](https://www.yardbarker.com/nhl/articles/the_losses_keep_coming_for_the_montreal_canadiens/s1_16958_44698497) — Yardbarker
+- [Kaiden Guhle will not be traveling to Columbus](https://www.yardbarker.com/nhl/articles/kaiden_guhle_will_not_be_traveling_to_columbus/s1_17387_44698081) — Yardbarker
 
 
 
