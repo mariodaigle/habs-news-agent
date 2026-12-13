@@ -1,10 +1,8 @@
-# Habs Digest — 2026-12-12 (morning)
+# Habs Digest — 2026-12-13 (evening)
 
-_Generated 2026-12-13T02:29:20Z_
+_Generated 2026-12-13T08:18:05Z_
 
 _Standing: 16-12-6, 38 pts, 34 GP, conf rank 6, streak W1 (most recent record on file -- may be last completed season's final if the new season hasn't started yet; cross-check the date)_
-
-**Canadiens 5 @ Blue Jackets 2 (final) at Nationwide Arena**
 
 ### Game Recap & Performance
 - [Canadiens Postgame: Caufield Ends Goal Drought, Habs Beat Blue Jackets 5-2](https://www.yardbarker.com/nhl/articles/canadiens_postgame_caufield_ends_goal_drought_habs_beat_blue_jackets_5_2/s1_17468_44703158) — Yardbarker
