@@ -1,16 +1,14 @@
-# Habs Digest — 2026-12-13 (morning)
+# Habs Digest — 2026-12-14 (evening)
 
-_Generated 2026-12-14T02:15:49Z_
+_Generated 2026-12-14T08:49:22Z_
 
 _Standing: 16-12-6, 38 pts, 34 GP, conf rank 6, streak W1 (most recent record on file -- may be last completed season's final if the new season hasn't started yet; cross-check the date)_
 
-### Game Recap & Performance
-- [Canadiens Get Much-Needed Breakthrough From Cole Caufield](https://www.yardbarker.com/nhl/articles/canadiens_get_much_needed_breakthrough_from_cole_caufield/s1_16454_44705984) — Yardbarker
-
 ### Trades & Roster Moves
-- [A Blue Line Trade Could Fix the Canadiens’ Forward Depth Issue](https://www.yardbarker.com/nhl/articles/a_blue_line_trade_could_fix_the_canadiens_forward_depth_issue/s1_16454_44706748) — Yardbarker
+- [A blue line trade could fix the Canadiens’ forward depth issue](https://www.yardbarker.com/nhl/articles/a_blue_line_trade_could_fix_the_canadiens_forward_depth_issue/s1_16454_44706748) — Yardbarker
 
 ### Injuries & Lineup
+- [Kaiden Guhle: Being tough doesn’t mean risking everything](https://www.yardbarker.com/nhl/articles/kaiden_guhle_being_tough_doesnt_mean_risking_everything/s1_17387_44708411) — Yardbarker
 - [The Theory Behind Ivan Demidov’s Absence](https://www.yardbarker.com/nhl/articles/the_theory_behind_ivan_demidovs_absence/s1_17387_44707309) — Yardbarker
 - [Lineup: 'I’d definitely start Carrier over Reinbacher'](https://www.yardbarker.com/nhl/articles/lineup_id_definitely_start_carrier_over_reinbacher/s1_17387_44706180) — Yardbarker
 
