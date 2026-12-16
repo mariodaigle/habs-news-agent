@@ -1,22 +1,24 @@
-# Habs Digest — 2026-12-15 (evening)
+# Habs Digest — 2026-12-16 (morning)
 
-_Generated 2026-12-15T14:51:51Z_
+_Generated 2026-12-16T04:54:21Z_
 
 _Standing: 17-12-6, 40 pts, 35 GP, conf rank 6, streak W2 (most recent record on file -- may be last completed season's final if the new season hasn't started yet; cross-check the date)_
 
-### Game Recap & Performance
-- [Top 4: The defender drafted after David Reinbacher keeps scoring](https://www.yardbarker.com/nhl/articles/top_4_the_defender_drafted_after_david_reinbacher_keeps_scoring/s1_17387_44715075) — Yardbarker
-- [Canadiens Postgame: Dylan Larkin Leads Habs To 4-1 Win Over Oilers](https://www.yardbarker.com/nhl/articles/canadiens_postgame_dylan_larkin_leads_habs_to_4_1_win_over_oilers/s1_17468_44713624) — Yardbarker
+### Trades & Roster Moves
+- [Dylan Larkin is finding his groove with the Canadiens thanks to scoring streak](https://www.yardbarker.com/nhl/articles/dylan_larkin_is_finding_his_groove_with_the_canadiens_thanks_to_scoring_streak/s1_13132_44717346) — Yardbarker
+
+### Prospects & Laval Rocket (AHL)
+- [Complete Guide to Montreal Canadiens Prospect LJ Mooney: Scouting Report, Stats and Development](https://www.yardbarker.com/nhl/articles/complete_guide_to_montreal_canadiens_prospect_lj_mooney_scouting_report_stats_and_development/s1_17352_44716730) — Yardbarker
 
 ### Other Habs News
-- [History Says Canadiens Can Salvage 2026-27 Season](https://www.yardbarker.com/nhl/articles/history_says_canadiens_can_salvage_2026_27_season/s1_16448_44715515) — Yardbarker
-- [Jakub Dobes Finds His Footing Again, Mike Matheson’s Importance, and the Parade Chairs](https://www.yardbarker.com/nhl/articles/jakub_dobes_finds_his_footing_again_mike_mathesons_importance_and_the_parade_chairs/s1_17387_44715454) — Yardbarker
-- [Dylan Larkin Scores in Fourth Straight Game as Canadiens Take Down Oilers](https://www.yardbarker.com/nhl/articles/dylan_larkin_scores_in_fourth_straight_game_as_canadiens_take_down_oilers/s1_17352_44715415) — Yardbarker
-- [McDavid’s Hit on Carrier Sparks Debate: Did He Get Off Easy?](https://www.yardbarker.com/nhl/articles/mcdavids_hit_on_carrier_sparks_debate_did_he_get_off_easy/s1_16454_44715309) — Yardbarker
-- [NHL roundup: Dylan Larkin, Canadiens end Oilers' winning streak](https://www.yardbarker.com/nhl/articles/nhl_roundup_dylan_larkin_canadiens_end_oilers_winning_streak/s1_17050_44714351) — Yardbarker
-- [The Canadiens Silence the Oilers’ Offense](https://www.yardbarker.com/nhl/articles/the_canadiens_silence_the_oilers_offense/s1_17387_44713476) — Yardbarker
-- [Dylan Larkin stays hot, Habs snap Oilers' 7-game win streak](https://www.yardbarker.com/nhl/articles/dylan_larkin_stays_hot_habs_snap_oilers_7_game_win_streak/s1_17050_44713466) — Yardbarker
-- [Dylan Larkin (who has scored a goal in four straight games) says he still has more to give](https://www.yardbarker.com/nhl/articles/dylan_larkin_who_has_scored_a_goal_in_four_straight_games_says_he_still_has_more_to_give/s1_17387_44713183) — Yardbarker
+- [The Canadiens have two No. 1 goalies, according to Pierre McGuire](https://www.yardbarker.com/nhl/articles/the_canadiens_have_two_no_1_goalies_according_to_pierre_mcguire/s1_17387_44718557) — Yardbarker
+- [Dylan Larkin has led the NHL in two categories since arriving in Montreal](https://www.yardbarker.com/nhl/articles/dylan_larkin_has_led_the_nhl_in_two_categories_since_arriving_in_montreal/s1_17387_44718474) — Yardbarker
+- [The CH reportedly tried to impress Connor McDavid last night, according to Sid Seixeiro](https://www.yardbarker.com/nhl/articles/the_ch_reportedly_tried_to_impress_connor_mcdavid_last_night_according_to_sid_seixeiro/s1_17387_44718346) — Yardbarker
+- [Lariviere: Dylan Larkin Sparking Canadiens’ Power Play](https://www.yardbarker.com/nhl/articles/lariviere_dylan_larkin_sparking_canadiens_power_play/s1_17468_44718177) — Yardbarker
+- [Puck Possession: Only One Defenseman Is Better Than Lane Hutson in the NHL](https://www.yardbarker.com/nhl/articles/puck_possession_only_one_defenseman_is_better_than_lane_hutson_in_the_nhl/s1_17387_44717864) — Yardbarker
+- [Selke Trophy: Love for Phillip Danault, but not for Nick Suzuki](https://www.yardbarker.com/nhl/articles/selke_trophy_love_for_phillip_danault_but_not_for_nick_suzuki/s1_17387_44717492) — Yardbarker
+- [A wonderful anecdote from Arber Xhekaj says a lot about Dylan Larkin](https://www.yardbarker.com/nhl/articles/a_wonderful_anecdote_from_arber_xhekaj_says_a_lot_about_dylan_larkin/s1_17387_44717248) — Yardbarker
+- [Canadiens’ Kent Hughes May Need To Rethink His Next Move](https://www.yardbarker.com/nhl/articles/canadiens_kent_hughes_may_need_to_rethink_his_next_move/s1_16454_44716699) — Yardbarker
 
 
 
