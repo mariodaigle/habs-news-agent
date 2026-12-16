@@ -1,6 +1,6 @@
-# Habs Digest — 2026-12-16 (morning)
+# Habs Digest — 2026-12-16 (evening)
 
-_Generated 2026-12-16T04:54:21Z_
+_Generated 2026-12-16T09:02:02Z_
 
 _Standing: 17-12-6, 40 pts, 35 GP, conf rank 6, streak W2 (most recent record on file -- may be last completed season's final if the new season hasn't started yet; cross-check the date)_
 
@@ -24,6 +24,6 @@ _Standing: 17-12-6, 40 pts, 35 GP, conf rank 6, streak W2 (most recent record on
 
 ---
 _Source warnings this run (non-fatal):_
-- fetching Habs Eyes on the Prize: HTTP 403
+- parsing Habs Eyes on the Prize: XML syntax error on line 93: element <link> closed by </head>
 - fetching r/Habs: HTTP 403 (reddit's public JSON endpoint is unauthenticated and frequently blocks bots -- this is expected to fail sometimes)
 - Anthropic API error (authentication_error): invalid x-api-key -- check CLAUDE_MODEL is a current model id at docs.anthropic.com/en/docs/about-claude/models
