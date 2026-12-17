@@ -1,33 +1,31 @@
-# Habs Digest — 2026-12-17 (morning)
+# Habs Digest — 2026-12-17 (evening)
 
-_Generated 2026-12-17T17:00:03Z_
+_Generated 2026-12-17T23:15:59Z_
 
 _Standing: 17-12-6, 40 pts, 35 GP, conf rank 6, streak W2 (most recent record on file -- may be last completed season's final if the new season hasn't started yet; cross-check the date)_
 
-### Game Recap & Performance
-- [Dylan Larkin Is Heating Up in Montreal & the Canadiens Need Him](https://www.yardbarker.com/nhl/articles/dylan_larkin_is_heating_up_in_montreal_the_canadiens_need_him/s1_17758_44722356) — Yardbarker
-
 ### Trades & Roster Moves
+- [Larkin Excels at Center, the Infirmary Is Overflowing in Laval, and a Habs Prospect Is Making Waves](https://www.yardbarker.com/nhl/articles/larkin_excels_at_center_the_infirmary_is_overflowing_in_laval_and_a_habs_prospect_is_making_waves/s1_17387_44727747) — Yardbarker
 - [Now it’s Craig Button’s turn to come to Dylan Larkin’s defense](https://www.yardbarker.com/nhl/articles/now_its_craig_buttons_turn_to_come_to_dylan_larkins_defense/s1_17387_44725816) — Yardbarker
-- [5 Signs the Canadiens Are Back on Track After Losing Streak](https://www.yardbarker.com/nhl/articles/5_signs_the_canadiens_are_back_on_track_after_losing_streak/s1_16448_44725521) — Yardbarker
 
 ### Injuries & Lineup
+- [Ivan Demidov Injury Update: Canadiens Winger Joins Road Trip](https://www.yardbarker.com/nhl/articles/ivan_demidov_injury_update_canadiens_winger_joins_road_trip/s1_17352_44727511) — Yardbarker
 - [Lariviere: Oliver Kapanen Proving His Worth](https://www.yardbarker.com/nhl/articles/lariviere_oliver_kapanen_proving_his_worth/s1_17468_44726086) — Yardbarker
-- [Chris Kreider tested his knee during practice](https://www.yardbarker.com/nhl/articles/chris_kreider_tested_his_knee_during_practice/s1_17387_44723528) — Yardbarker
 
 ### Prospects & Laval Rocket (AHL)
-- [Five Montreal Canadiens Prospects Who Could Make an Impact in the NHL](https://www.yardbarker.com/nhl/articles/five_montreal_canadiens_prospects_who_could_make_an_impact_in_the_nhl/s1_17352_44723207) — Yardbarker
+- [Gleb Pugachyov: No Ice Time on His Return to the KHL](https://www.yardbarker.com/nhl/articles/gleb_pugachyov_no_ice_time_on_his_return_to_the_khl/s1_17387_44726802) — Yardbarker
 
 ### Other Habs News
-- [Canadiens’ Blue Line Could Benefit From a Veteran Addition](https://www.yardbarker.com/nhl/articles/canadiens_blue_line_could_benefit_from_a_veteran_addition/s1_16448_44725518) — Yardbarker
-- [Mathieu Olivier in Montreal: The Idea Is (Once Again) Gaining Popularity](https://www.yardbarker.com/nhl/articles/mathieu_olivier_in_montreal_the_idea_is_once_again_gaining_popularity/s1_17387_44723003) — Yardbarker
-- [Martin St. Louis Criticism: Canadiens’ Phillip Danault Defends Coach](https://www.yardbarker.com/nhl/articles/martin_st_louis_criticism_canadiens_phillip_danault_defends_coach/s1_17352_44722952) — Yardbarker
-- [The (false) narrative about Larkin, the CH in Christmas mode, and another goal for Zharovsky](https://www.yardbarker.com/nhl/articles/the_false_narrative_about_larkin_the_ch_in_christmas_mode_and_another_goal_for_zharovsky/s1_17387_44722678) — Yardbarker
+- [Is the Montreal Canadiens’ Goaltending Situation Good Enough to Compete?](https://www.yardbarker.com/nhl/articles/is_the_montreal_canadiens_goaltending_situation_good_enough_to_compete/s1_17352_44727772) — Yardbarker
+- [The Canadiens Have Reasons to Be Patient With Chris Kreider](https://www.yardbarker.com/nhl/articles/the_canadiens_have_reasons_to_be_patient_with_chris_kreider/s1_16454_44726911) — Yardbarker
+- [Chris Kreider is on the trip: he could play before Christmas](https://www.yardbarker.com/nhl/articles/chris_kreider_is_on_the_trip_he_could_play_before_christmas/s1_17387_44726606) — Yardbarker
+- [Training: David Reinbacher Returns with Lane Hutson](https://www.yardbarker.com/nhl/articles/training_david_reinbacher_returns_with_lane_hutson/s1_17387_44726411) — Yardbarker
+- [Chris Kreider practiced with the regulars](https://www.yardbarker.com/nhl/articles/chris_kreider_practiced_with_the_regulars/s1_17387_44726298) — Yardbarker
 
 
 
 ---
 _Source warnings this run (non-fatal):_
-- fetching Habs Eyes on the Prize: HTTP 403
+- parsing Habs Eyes on the Prize: XML syntax error on line 93: element <link> closed by </head>
 - fetching r/Habs: HTTP 403 (reddit's public JSON endpoint is unauthenticated and frequently blocks bots -- this is expected to fail sometimes)
 - Anthropic API error (authentication_error): invalid x-api-key -- check CLAUDE_MODEL is a current model id at docs.anthropic.com/en/docs/about-claude/models
