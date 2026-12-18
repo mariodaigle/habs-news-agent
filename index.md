@@ -10,6 +10,7 @@ Automated Montreal Canadiens news digest -- trades/rumours, injuries/lineup, gam
 
 ## Archive
 
+- [2026-12-18-morning](digests/2026-12-18-morning.html)
 - [2026-12-17-morning](digests/2026-12-17-morning.html)
 - [2026-12-17-evening](digests/2026-12-17-evening.html)
 - [2026-12-16-morning](digests/2026-12-16-morning.html)
