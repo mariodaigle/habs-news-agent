@@ -1,24 +1,24 @@
-# Habs Digest — 2026-12-19 (evening)
+# Habs Digest — 2026-12-20 (morning)
 
-_Generated 2026-12-19T22:39:52Z_
+_Generated 2026-12-20T15:54:31Z_
 
-_Standing: 17-12-7, 41 pts, 36 GP, conf rank 6, streak OT1 (most recent record on file -- may be last completed season's final if the new season hasn't started yet; cross-check the date)_
+_Standing: 18-12-7, 43 pts, 37 GP, conf rank 6, streak W1 (most recent record on file -- may be last completed season's final if the new season hasn't started yet; cross-check the date)_
 
 ### Game Recap & Performance
-- [ECHL: Pl Luchuk Strikes Twice in the Third, but Savannah’s Four-Goal Start Holds: Ghost Pirates 5, Solar Bears 2](https://www.yardbarker.com/nhl/articles/echl_pl_luchuk_strikes_twice_in_the_third_but_savannahs_four_goal_start_holds_ghost_pirates_5_solar_bears_2/s1_17352_44736206) — Yardbarker
-- [Canadiens Postgame: Habs Blow 3rd Period Lead and Lose 4-3 In OT](https://www.yardbarker.com/nhl/articles/canadiens_postgame_habs_blow_3rd_period_lead_and_lose_4_3_in_ot/s1_17468_44733325) — Yardbarker
-- [Canadiens Postgame: Habs Blow 3rd Period and Lose 4-3 In OT](https://www.yardbarker.com/nhl/articles/canadiens_postgame_habs_blow_3rd_period_and_lose_4_3_in_ot/s1_17468_44733293) — Yardbarker
-- [Sabres continue OT run with comeback win over Canadiens](https://www.yardbarker.com/nhl/articles/sabres_continue_ot_run_with_comeback_win_over_canadiens/s1_17050_44733104) — Yardbarker
+- [3 Takeaways From the Canadiens’ 4-3 OT Win Over the Wild](https://www.yardbarker.com/nhl/articles/3_takeaways_from_the_canadiens_4_3_ot_win_over_the_wild/s1_16448_44738764) — Yardbarker
+- [Canadiens Postgame: Habs Steal 4-3 OT Win Against Wild](https://www.yardbarker.com/nhl/articles/canadiens_postgame_habs_steal_4_3_ot_win_against_wild/s1_17468_44737149) — Yardbarker
+- [Dylan Larkin lifts Canadiens past Wild in overtime](https://www.yardbarker.com/nhl/articles/dylan_larkin_lifts_canadiens_past_wild_in_overtime/s1_17050_44736988) — Yardbarker
+- [Canadiens Goalie Prospect Emmett Croteau Leads Dartmouth to Road Win Over Vermont Before Holiday Break](https://www.yardbarker.com/nhl/articles/canadiens_goalie_prospect_emmett_croteau_leads_dartmouth_to_road_win_over_vermont_before_holiday_break/s1_17352_44736816) — Yardbarker
 
-### Trades & Roster Moves
-- [Seven Trade Targets for the Montreal Canadiens](https://www.yardbarker.com/nhl/articles/seven_trade_targets_for_the_montreal_canadiens/s1_17352_44731648) — Yardbarker
+### Prospects & Laval Rocket (AHL)
+- [3 Prospects the Canadiens Should Keep an Eye on at the 2027 World Juniors](https://www.yardbarker.com/nhl/articles/3_prospects_the_canadiens_should_keep_an_eye_on_at_the_2027_world_juniors/s1_16448_44738536) — Yardbarker
 
 ### Other Habs News
+- [Canadiens Coach Martin St. Louis Needs to Work on Some Things](https://www.yardbarker.com/nhl/articles/canadiens_coach_martin_st_louis_needs_to_work_on_some_things/s1_16448_44738766) — Yardbarker
+- [Antti Niemi, who helped Blackhawks end Cup drought, dies](https://www.yardbarker.com/nhl/articles/antti_niemi_who_helped_blackhawks_end_cup_drought_dies/s1_17050_44738591) — Yardbarker
+- [Stanley Cup Champion Antti Niemi Passes Away at 43](https://www.yardbarker.com/nhl/articles/stanley_cup_champion_antti_niemi_passes_away_at_43/s1_17352_44738487) — Yardbarker
+- [Antti Niemi Passes Away At 43](https://www.yardbarker.com/nhl/articles/antti_niemi_passes_away_at_43/s1_14825_44738345) — Yardbarker
 - [There’s More to the Canadiens’ Alexandre Carrier’s Game Than Scoring](https://www.yardbarker.com/nhl/articles/theres_more_to_the_canadiens_alexandre_carriers_game_than_scoring/s1_16454_44736238) — Yardbarker
-- [The Canadiens Keep Making the Same Mistake During Games](https://www.yardbarker.com/nhl/articles/the_canadiens_keep_making_the_same_mistake_during_games/s1_16454_44735807) — Yardbarker
-- [6 Montreal Canadiens Players on the Ballot for the 2027 NHL All-Star Game](https://www.yardbarker.com/nhl/articles/6_montreal_canadiens_players_on_the_ballot_for_the_2027_nhl_all_star_game/s1_16448_44735618) — Yardbarker
-- [Nick Suzuki Keeps Producing, Even When the Canadiens Don't](https://www.yardbarker.com/nhl/articles/nick_suzuki_keeps_producing_even_when_the_canadiens_dont/s1_17758_44735102) — Yardbarker
-- [Canadiens Must Learn to Close Out Games After Sabres Collapse](https://www.yardbarker.com/nhl/articles/canadiens_must_learn_to_close_out_games_after_sabres_collapse/s1_17352_44734400) — Yardbarker
 
 
 
