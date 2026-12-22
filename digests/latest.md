@@ -1,28 +1,26 @@
-# Habs Digest — 2026-12-21 (morning)
+# Habs Digest — 2026-12-21 (evening)
 
-_Generated 2026-12-21T19:59:54Z_
+_Generated 2026-12-22T01:56:01Z_
 
 _Standing: 18-12-7, 43 pts, 37 GP, conf rank 6, streak W1 (most recent record on file -- may be last completed season's final if the new season hasn't started yet; cross-check the date)_
 
 ### Game Recap & Performance
+- [Kaiden Guhle practiced with the team | Chris Kreider could play tomorrow](https://www.yardbarker.com/nhl/articles/kaiden_guhle_practiced_with_the_team_chris_kreider_could_play_tomorrow/s1_17387_44744442) — Yardbarker
 - [3 Canadiens Players Who Could Be Playing Their Final Season in Montreal](https://www.yardbarker.com/nhl/articles/3_canadiens_players_who_could_be_playing_their_final_season_in_montreal/s1_16454_44743844) — Yardbarker
-- [3 Takeaways From the Canadiens’ 4-3 OT Win Over the Wild](https://www.yardbarker.com/nhl/articles/3_takeaways_from_the_canadiens_4_3_ot_win_over_the_wild/s1_16448_44738764) — Yardbarker
-
-### Trades & Roster Moves
-- [The Dylan Larkin Trade Is Finally Paying Off for the Canadiens](https://www.yardbarker.com/nhl/articles/the_dylan_larkin_trade_is_finally_paying_off_for_the_canadiens/s1_16454_44742997) — Yardbarker
 
 ### Injuries & Lineup
-- [Could Ryan O’Reilly Become a Montreal Canadien? How He Would Fit Into the Canadiens’ Lineup](https://www.yardbarker.com/nhl/articles/could_ryan_oreilly_become_a_montreal_canadien_how_he_would_fit_into_the_canadiens_lineup/s1_17352_44739000) — Yardbarker
+- [Lariviere: Alexandre Texier Should Be The Odd-Man Out For Chris Kreider](https://www.yardbarker.com/nhl/articles/lariviere_alexandre_texier_should_be_the_odd_man_out_for_chris_kreider/s1_17468_44745530) — Yardbarker
+- [Nikita Kucherov in Montreal: The Canadiens’ name is back in the conversation](https://www.yardbarker.com/nhl/articles/nikita_kucherov_in_montreal_the_canadiens_name_is_back_in_the_conversation/s1_17387_44744529) — Yardbarker
 
 ### Prospects & Laval Rocket (AHL)
 - [Gleb Pugachyov scored two goals today](https://www.yardbarker.com/nhl/articles/gleb_pugachyov_scored_two_goals_today/s1_17387_44744175) — Yardbarker
 
 ### Other Habs News
-- [Adam Engstrom is still with the Canadiens in Minnesota](https://www.yardbarker.com/nhl/articles/adam_engstrom_is_still_with_the_canadiens_in_minnesota/s1_17387_44743996) — Yardbarker
+- [Dylan Larkin has (once again) demonstrated his leadership](https://www.yardbarker.com/nhl/articles/dylan_larkin_has_once_again_demonstrated_his_leadership/s1_17387_44745721) — Yardbarker
+- [Antti Niemi: Phillip Danault pays tribute to the man who 'took him under his wing'](https://www.yardbarker.com/nhl/articles/antti_niemi_phillip_danault_pays_tribute_to_the_man_who_took_him_under_his_wing/s1_17387_44745431) — Yardbarker
+- [A talented team, but not quite ready for the playoffs](https://www.yardbarker.com/nhl/articles/a_talented_team_but_not_quite_ready_for_the_playoffs/s1_17387_44744530) — Yardbarker
 - [Alexandre Carrier: Accepting a discount 'to save money for this summer'](https://www.yardbarker.com/nhl/articles/alexandre_carrier_accepting_a_discount_to_save_money_for_this_summer/s1_17387_44743993) — Yardbarker
 - [Montreal Canadiens Special Teams Are Holding Them Back](https://www.yardbarker.com/nhl/articles/montreal_canadiens_special_teams_are_holding_them_back/s1_17352_44743285) — Yardbarker
-- [Nick Suzuki Keeps Carrying the Canadiens’ Offense](https://www.yardbarker.com/nhl/articles/nick_suzuki_keeps_carrying_the_canadiens_offense/s1_16454_44740557) — Yardbarker
-- [Antti Niemi, First Finnish-Born Goalie to Win Stanley Cup, Dies at 43](https://www.yardbarker.com/nhl/articles/antti_niemi_first_finnish_born_goalie_to_win_stanley_cup_dies_at_43/s1_16454_44738994) — Yardbarker
 
 
 
