@@ -1,26 +1,26 @@
-# Habs Digest — 2026-12-22 (evening)
+# Habs Digest — 2026-12-23 (morning)
 
-_Generated 2026-12-23T00:04:04Z_
+_Generated 2026-12-23T17:40:26Z_
 
-_Standing: 18-12-7, 43 pts, 37 GP, conf rank 6, streak W1 (most recent record on file -- may be last completed season's final if the new season hasn't started yet; cross-check the date)_
+_Standing: 18-12-8, 44 pts, 38 GP, conf rank 6, streak OT1 (most recent record on file -- may be last completed season's final if the new season hasn't started yet; cross-check the date)_
 
 ### Game Recap & Performance
-- [Canadiens Update: Chris Kreider Is Back, Fowler Starts](https://www.yardbarker.com/nhl/articles/canadiens_update_chris_kreider_is_back_fowler_starts/s1_17468_44749410) — Yardbarker
+- [Canadiens Postgame: Habs Fall 4-3 In OT To Blue Jackets](https://www.yardbarker.com/nhl/articles/canadiens_postgame_habs_fall_4_3_in_ot_to_blue_jackets/s1_17468_44751908) — Yardbarker
+- [Canadiens Postgame: Habs Fell 4-3 In OT To Blue Jackets](https://www.yardbarker.com/nhl/articles/canadiens_postgame_habs_fell_4_3_in_ot_to_blue_jackets/s1_17468_44750656) — Yardbarker
+
+### Trades & Roster Moves
+- [Opinion: A Potential Blockbuster Trade Between Toronto and Montreal](https://www.yardbarker.com/nhl/articles/opinion_a_potential_blockbuster_trade_between_toronto_and_montreal/s1_17352_44752775) — Yardbarker
+- [The Ultimate Canadiens Trade Chips in the NHL Roster Freeze](https://www.yardbarker.com/nhl/articles/the_ultimate_canadiens_trade_chips_in_the_nhl_roster_freeze/s1_16454_44752132) — Yardbarker
 
 ### Injuries & Lineup
-- ['He was one of our best players': Martin St-Louis defends Alexandre Texier](https://www.yardbarker.com/nhl/articles/he_was_one_of_our_best_players_martin_st_louis_defends_alexandre_texier/s1_17387_44749635) — Yardbarker
-- [Canadiens’ Chris Kreider to return after 18-game absence](https://www.yardbarker.com/nhl/articles/canadiens_chris_kreider_to_return_after_18_game_absence/s1_16958_44749208) — Yardbarker
-- [Canadiens Activate Chris Kreider](https://www.yardbarker.com/nhl/articles/canadiens_activate_chris_kreider/s1_14825_44748739) — Yardbarker
-
-### Prospects & Laval Rocket (AHL)
-- [Gleb Pugachyov: No ice time today on his return to the KHL](https://www.yardbarker.com/nhl/articles/gleb_pugachyov_no_ice_time_today_on_his_return_to_the_khl/s1_17387_44749327) — Yardbarker
-- [Montreal Canadiens Prospects to Watch at the 2027 World Junior Championship](https://www.yardbarker.com/nhl/articles/montreal_canadiens_prospects_to_watch_at_the_2027_world_junior_championship/s1_17352_44748488) — Yardbarker
+- [Owen Beck Has Earned His Spot in the Canadiens’ Lineup](https://www.yardbarker.com/nhl/articles/owen_beck_has_earned_his_spot_in_the_canadiens_lineup/s1_16448_44752369) — Yardbarker
 
 ### Other Habs News
-- [Jacob Fowler is going to play tonight (and that’s the right decision)](https://www.yardbarker.com/nhl/articles/jacob_fowler_is_going_to_play_tonight_and_thats_the_right_decision/s1_17387_44748620) — Yardbarker
-- [Ivan Demidov skated this morning | Will Chris Kreider return tonight?](https://www.yardbarker.com/nhl/articles/ivan_demidov_skated_this_morning_will_chris_kreider_return_tonight/s1_17387_44748348) — Yardbarker
-- [Gain a Little Weight: Ilya Kovalchuk’s Advice for Ivan Demidov](https://www.yardbarker.com/nhl/articles/gain_a_little_weight_ilya_kovalchuks_advice_for_ivan_demidov/s1_17387_44748020) — Yardbarker
-- [Canadiens’ Nick Suzuki Is Heating up at the Perfect Time](https://www.yardbarker.com/nhl/articles/canadiens_nick_suzuki_is_heating_up_at_the_perfect_time/s1_16448_44747910) — Yardbarker
+- [Why So Many Canadiens Games Go Past 60 Minutes](https://www.yardbarker.com/nhl/articles/why_so_many_canadiens_games_go_past_60_minutes/s1_17468_44752803) — Yardbarker
+- [The law of numbers spares no one—not even the Canadiens](https://www.yardbarker.com/nhl/articles/the_law_of_numbers_spares_no_onenot_even_the_canadiens/s1_17387_44752701) — Yardbarker
+- [The Canadiens have a serious problem with advances](https://www.yardbarker.com/nhl/articles/the_canadiens_have_a_serious_problem_with_advances/s1_17387_44752166) — Yardbarker
+- [Dylan Larkin Extends Point Streak to Seven Games Despite Canadiens’ Overtime Loss](https://www.yardbarker.com/nhl/articles/dylan_larkin_extends_point_streak_to_seven_games_despite_canadiens_overtime_loss/s1_17352_44751782) — Yardbarker
+- [Jackets capitalize in OT again, beat Canadiens to win 4th straight](https://www.yardbarker.com/nhl/articles/jackets_capitalize_in_ot_again_beat_canadiens_to_win_4th_straight/s1_17050_44750544) — Yardbarker
 
 
 
