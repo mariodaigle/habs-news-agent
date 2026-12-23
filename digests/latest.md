@@ -1,26 +1,28 @@
-# Habs Digest — 2026-12-23 (morning)
+# Habs Digest — 2026-12-23 (evening)
 
-_Generated 2026-12-23T17:40:26Z_
+_Generated 2026-12-23T23:54:41Z_
 
 _Standing: 18-12-8, 44 pts, 38 GP, conf rank 6, streak OT1 (most recent record on file -- may be last completed season's final if the new season hasn't started yet; cross-check the date)_
 
 ### Game Recap & Performance
-- [Canadiens Postgame: Habs Fall 4-3 In OT To Blue Jackets](https://www.yardbarker.com/nhl/articles/canadiens_postgame_habs_fall_4_3_in_ot_to_blue_jackets/s1_17468_44751908) — Yardbarker
-- [Canadiens Postgame: Habs Fell 4-3 In OT To Blue Jackets](https://www.yardbarker.com/nhl/articles/canadiens_postgame_habs_fell_4_3_in_ot_to_blue_jackets/s1_17468_44750656) — Yardbarker
+- [NHL Game Recap: Columbus Blue Jackets vs Montreal Canadiens | 12/22/2026](https://www.yardbarker.com/nhl/articles/nhl_game_recap_columbus_blue_jackets_vs_montreal_canadiens_12222026/s1_17352_44754181) — Yardbarker
 
 ### Trades & Roster Moves
 - [Opinion: A Potential Blockbuster Trade Between Toronto and Montreal](https://www.yardbarker.com/nhl/articles/opinion_a_potential_blockbuster_trade_between_toronto_and_montreal/s1_17352_44752775) — Yardbarker
-- [The Ultimate Canadiens Trade Chips in the NHL Roster Freeze](https://www.yardbarker.com/nhl/articles/the_ultimate_canadiens_trade_chips_in_the_nhl_roster_freeze/s1_16454_44752132) — Yardbarker
 
 ### Injuries & Lineup
-- [Owen Beck Has Earned His Spot in the Canadiens’ Lineup](https://www.yardbarker.com/nhl/articles/owen_beck_has_earned_his_spot_in_the_canadiens_lineup/s1_16448_44752369) — Yardbarker
+- [Tony Marinaro criticizes the captain’s effort: 'If he’s not injured, this is unacceptable'](https://www.yardbarker.com/nhl/articles/tony_marinaro_criticizes_the_captains_effort_if_hes_not_injured_this_is_unacceptable/s1_17387_44753888) — Yardbarker
+
+### Prospects & Laval Rocket (AHL)
+- [Complete Guide to Carlos Händel: Stats, Scouting and World Juniors](https://www.yardbarker.com/nhl/articles/complete_guide_to_carlos_hndel_stats_scouting_and_world_juniors/s1_17352_44753268) — Yardbarker
 
 ### Other Habs News
+- [Lariviere: Three Things The Canadiens Need To Fix After Christmas](https://www.yardbarker.com/nhl/articles/lariviere_three_things_the_canadiens_need_to_fix_after_christmas/s1_17468_44754149) — Yardbarker
+- [2006: Bob Gainey fired Claude Julien… and then offered him an assistant coach position](https://www.yardbarker.com/nhl/articles/2006_bob_gainey_fired_claude_julien_and_then_offered_him_an_assistant_coach_position/s1_17387_44754121) — Yardbarker
+- [Lane Hutson plays too much (and it’s becoming a problem)](https://www.yardbarker.com/nhl/articles/lane_hutson_plays_too_much_and_its_becoming_a_problem/s1_17387_44753644) — Yardbarker
+- [Phillip Danault no longer wanted to play for Jim Hiller, according to Frank Seravalli](https://www.yardbarker.com/nhl/articles/phillip_danault_no_longer_wanted_to_play_for_jim_hiller_according_to_frank_seravalli/s1_17387_44753256) — Yardbarker
+- [Nikita Kucherov’s Frustration, the CH Is Selling Quite a Few Jerseys, and the Canadiens’ Scorers](https://www.yardbarker.com/nhl/articles/nikita_kucherovs_frustration_the_ch_is_selling_quite_a_few_jerseys_and_the_canadiens_scorers/s1_17387_44752971) — Yardbarker
 - [Why So Many Canadiens Games Go Past 60 Minutes](https://www.yardbarker.com/nhl/articles/why_so_many_canadiens_games_go_past_60_minutes/s1_17468_44752803) — Yardbarker
-- [The law of numbers spares no one—not even the Canadiens](https://www.yardbarker.com/nhl/articles/the_law_of_numbers_spares_no_onenot_even_the_canadiens/s1_17387_44752701) — Yardbarker
-- [The Canadiens have a serious problem with advances](https://www.yardbarker.com/nhl/articles/the_canadiens_have_a_serious_problem_with_advances/s1_17387_44752166) — Yardbarker
-- [Dylan Larkin Extends Point Streak to Seven Games Despite Canadiens’ Overtime Loss](https://www.yardbarker.com/nhl/articles/dylan_larkin_extends_point_streak_to_seven_games_despite_canadiens_overtime_loss/s1_17352_44751782) — Yardbarker
-- [Jackets capitalize in OT again, beat Canadiens to win 4th straight](https://www.yardbarker.com/nhl/articles/jackets_capitalize_in_ot_again_beat_canadiens_to_win_4th_straight/s1_17050_44750544) — Yardbarker
 
 
 
