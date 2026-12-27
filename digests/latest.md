@@ -1,24 +1,26 @@
-# Habs Digest — 2026-12-27 (morning)
+# Habs Digest — 2026-12-27 (evening)
 
-_Generated 2026-12-27T17:11:41Z_
+_Generated 2026-12-27T23:23:44Z_
 
 _Standing: 19-12-8, 46 pts, 39 GP, conf rank 5, streak W1 (most recent record on file -- may be last completed season's final if the new season hasn't started yet; cross-check the date)_
 
-### Game Recap & Performance
-- [3 Takeaways From the Canadiens’ 3-2 OT Win Over the Maple Leafs](https://www.yardbarker.com/nhl/articles/3_takeaways_from_the_canadiens_3_2_ot_win_over_the_maple_leafs/s1_16448_44765382) — Yardbarker
-- [Canadiens’ Dylan Larkin doubtful for Sunday’s Stars game after crash into boards](https://www.yardbarker.com/nhl/articles/canadiens_dylan_larkin_doubtful_for_sundays_stars_game_after_crash_into_boards/s1_17668_44764851) — Yardbarker
-- [Watch: Zachary Bolduc’s overtime winner hands Maple Leafs seventh straight loss](https://www.yardbarker.com/nhl/articles/watch_zachary_bolducs_overtime_winner_hands_maple_leafs_seventh_straight_loss/s1_17668_44764295) — Yardbarker
+### Trades & Roster Moves
+- [Ivan Demidov Injury, Ekman-Larsson Trade Talk Headline NHL Rumors](https://www.yardbarker.com/nhl/articles/ivan_demidov_injury_ekman_larsson_trade_talk_headline_nhl_rumors/s1_17352_44766057) — Yardbarker
 
 ### Injuries & Lineup
-- [Dylan Larkin: His History of Neck Injuries Fuels Concerns](https://www.yardbarker.com/nhl/articles/dylan_larkin_his_history_of_neck_injuries_fuels_concerns/s1_17387_44765231) — Yardbarker
-- [Player of the Game: Zachary Bolduc is brought back down to earth by Martin St-Louis](https://www.yardbarker.com/nhl/articles/player_of_the_game_zachary_bolduc_is_brought_back_down_to_earth_by_martin_st_louis/s1_17387_44765047) — Yardbarker
-- [Laval Rocket: Five Things We’ve Learned Heading Into 2027](https://www.yardbarker.com/nhl/articles/laval_rocket_five_things_weve_learned_heading_into_2027/s1_17352_44764825) — Yardbarker
-- [NHL roundup: Zachary Bolduc scores in OT as Canadiens extend point streak](https://www.yardbarker.com/nhl/articles/nhl_roundup_zachary_bolduc_scores_in_ot_as_canadiens_extend_point_streak/s1_17050_44764324) — Yardbarker
+- [Report: Canadiens Place Dylan Larkin on LTIR After Injury Against Maple Leafs](https://www.yardbarker.com/nhl/articles/report_canadiens_place_dylan_larkin_on_ltir_after_injury_against_maple_leafs/s1_17352_44766796) — Yardbarker
+- [Larkin’s Injury: Montreal Should Give Sidney Crosby Another Chance](https://www.yardbarker.com/nhl/articles/larkins_injury_montreal_should_give_sidney_crosby_another_chance/s1_17387_44766508) — Yardbarker
+- [Stars Catch Canadiens Without Dylan Larkin, Juraj Slafkovsky](https://www.yardbarker.com/nhl/articles/stars_catch_canadiens_without_dylan_larkin_juraj_slafkovsky/s1_17810_44766348) — Yardbarker
+- [Who Steps Up Now That Montreal’s Lost Dylan Larkin?](https://www.yardbarker.com/nhl/articles/who_steps_up_now_that_montreals_lost_dylan_larkin/s1_16454_44766193) — Yardbarker
+- [Demidov, Larkin, and Slafkovsky: a trio all on the injured list](https://www.yardbarker.com/nhl/articles/demidov_larkin_and_slafkovsky_a_trio_all_on_the_injured_list/s1_17387_44766083) — Yardbarker
+- [Canadiens’ Dylan Larkin, Juraj Slafkovsky out indefinitely](https://www.yardbarker.com/nhl/articles/canadiens_dylan_larkin_juraj_slafkovsky_out_indefinitely/s1_16958_44765782) — Yardbarker
+
+### Prospects & Laval Rocket (AHL)
+- [Canadiens Cole Hutson Draft Pass: Was Kent Hughes Actually Wrong?](https://www.yardbarker.com/nhl/articles/canadiens_cole_hutson_draft_pass_was_kent_hughes_actually_wrong/s1_17352_44766102) — Yardbarker
 
 ### Other Habs News
+- [Brett Berard Recalled by the CH](https://www.yardbarker.com/nhl/articles/brett_berard_recalled_by_the_ch/s1_17387_44765728) — Yardbarker
 - [Dylan Larkin and Juraj Slafkovsky Sidelined Indefinitely](https://www.yardbarker.com/nhl/articles/dylan_larkin_and_juraj_slafkovsky_sidelined_indefinitely/s1_17387_44765536) — Yardbarker
-- [Canadiens Have a David Reinbacher Problem](https://www.yardbarker.com/nhl/articles/canadiens_have_a_david_reinbacher_problem/s1_16454_44765240) — Yardbarker
-- [Stars, Canadiens both ailing heading into matchup in Montreal](https://www.yardbarker.com/nhl/articles/stars_canadiens_both_ailing_heading_into_matchup_in_montreal/s1_17050_44764847) — Yardbarker
 
 
 
