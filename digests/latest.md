@@ -1,28 +1,26 @@
-# Habs Digest — 2026-12-30 (evening)
+# Habs Digest — 2026-12-31 (morning)
 
-_Generated 2026-12-31T00:45:16Z_
+_Generated 2026-12-31T18:19:33Z_
 
 _Standing: 20-13-8, 48 pts, 41 GP, conf rank 5, streak L1 (most recent record on file -- may be last completed season's final if the new season hasn't started yet; cross-check the date)_
 
-### Game Recap & Performance
-- [3 Takeaways From the Blue Jackets’ Gritty 4-3 Win Over the Canadiens](https://www.yardbarker.com/nhl/articles/3_takeaways_from_the_blue_jackets_gritty_4_3_win_over_the_canadiens/s1_16448_44778075) — Yardbarker
-
 ### Trades & Roster Moves
+- [Nikita Kucherov Feature: 'I’m convinced the Canadiens will go all out'](https://www.yardbarker.com/nhl/articles/nikita_kucherov_feature_im_convinced_the_canadiens_will_go_all_out/s1_17387_44783114) — Yardbarker
+- [Canadiens Should Pursue Nikita Kucherov in Free Agency Rather Than via Trade](https://www.yardbarker.com/nhl/articles/canadiens_should_pursue_nikita_kucherov_in_free_agency_rather_than_via_trade/s1_16448_44782523) — Yardbarker
 - [Lightning GM Julien BriseBois would like to trade Nikita Kucherov quickly, but says 'market is going to talk'](https://www.yardbarker.com/nhl/articles/lightning_gm_julien_brisebois_would_like_to_trade_nikita_kucherov_quickly_but_says_market_is_going_to_talk/s1_13132_44780064) — Yardbarker
-- [Nikita Kucherov in Montreal: An Unlikely Scenario (At Least for This Season)](https://www.yardbarker.com/nhl/articles/nikita_kucherov_in_montreal_an_unlikely_scenario_at_least_for_this_season/s1_17387_44779897) — Yardbarker
-- [Trade: Adam Engstrom at the Center of Discussions](https://www.yardbarker.com/nhl/articles/trade_adam_engstrom_at_the_center_of_discussions/s1_17387_44778139) — Yardbarker
 
 ### Injuries & Lineup
-- [Here is How Lane Hutson is Rewriting Canadiens History](https://www.yardbarker.com/nhl/articles/here_is_how_lane_hutson_is_rewriting_canadiens_history/s1_16454_44778860) — Yardbarker
+- ['We want Kucherov': Canadiens fans can get Tampa Bay’s attention](https://www.yardbarker.com/nhl/articles/we_want_kucherov_canadiens_fans_can_get_tampa_bays_attention/s1_17387_44782595) — Yardbarker
 
 ### Prospects & Laval Rocket (AHL)
-- [Brett Berard Returns to Laval](https://www.yardbarker.com/nhl/articles/brett_berard_returns_to_laval/s1_17387_44778086) — Yardbarker
+- [Canadiens' Reilly Walsh Is Making Some Noise in Laval](https://www.yardbarker.com/nhl/articles/canadiens_reilly_walsh_is_making_some_noise_in_laval/s1_17758_44782933) — Yardbarker
+- [Michael Hage had an excellent Spengler Cup](https://www.yardbarker.com/nhl/articles/michael_hage_had_an_excellent_spengler_cup/s1_17387_44782659) — Yardbarker
 
 ### Other Habs News
-- [Slipping Lightning have chance to gain ground vs. battered Canadiens](https://www.yardbarker.com/nhl/articles/slipping_lightning_have_chance_to_gain_ground_vs_battered_canadiens/s1_17050_44779336) — Yardbarker
-- [Practice: Zachary Bolduc Loses His Spot, Adam Engstrom Steps Up, and Alexandre Texier Leaves](https://www.yardbarker.com/nhl/articles/practice_zachary_bolduc_loses_his_spot_adam_engstrom_steps_up_and_alexandre_texier_leaves/s1_17387_44778747) — Yardbarker
-- [Kaiden Guhle and Josh Anderson Missed Practice](https://www.yardbarker.com/nhl/articles/kaiden_guhle_and_josh_anderson_missed_practice/s1_17387_44778577) — Yardbarker
-- [A Canadiens player dominated PuckPedia in 2026](https://www.yardbarker.com/nhl/articles/a_canadiens_player_dominated_puckpedia_in_2026/s1_17387_44778291) — Yardbarker
+- [3 Things the Canadiens Did Great During 2026](https://www.yardbarker.com/nhl/articles/3_things_the_canadiens_did_great_during_2026/s1_16454_44783180) — Yardbarker
+- [Nikita Kucherov Feature: Three Canadiens Players to Watch](https://www.yardbarker.com/nhl/articles/nikita_kucherov_feature_three_canadiens_players_to_watch/s1_17387_44782287) — Yardbarker
+- [Lariviere: Canadiens Need To Buy In For 60 Minutes](https://www.yardbarker.com/nhl/articles/lariviere_canadiens_need_to_buy_in_for_60_minutes/s1_17468_44782081) — Yardbarker
+- ['If the CH makes a move, several players from the current roster will leave.'](https://www.yardbarker.com/nhl/articles/if_the_ch_makes_a_move_several_players_from_the_current_roster_will_leave/s1_17387_44780586) — Yardbarker
 
 
 
