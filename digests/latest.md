@@ -1,30 +1,26 @@
-# Habs Digest — 2026-12-31 (evening)
+# Habs Digest — 2027-01-01 (morning)
 
-_Generated 2027-01-01T01:01:25Z_
+_Generated 2027-01-01T18:39:31Z_
 
 _Standing: 21-13-8, 50 pts, 42 GP, conf rank 5, streak W1 (most recent record on file -- may be last completed season's final if the new season hasn't started yet; cross-check the date)_
-
-**Canadiens 4 @ Lightning 1 (final) at Benchmark International Arena**
 
 ### Game Recap & Performance
 - [Canadiens Postgame: Complete Effort Leads Habs Over Lightning](https://www.yardbarker.com/nhl/articles/canadiens_postgame_complete_effort_leads_habs_over_lightning/s1_17468_44784361) — Yardbarker
 
 ### Trades & Roster Moves
-- [Canadiens Will Be 'In Big' On Nikita Kucherov: Right Decision?](https://www.yardbarker.com/nhl/articles/canadiens_will_be_in_big_on_nikita_kucherov_right_decision/s1_16454_44783440) — Yardbarker
-- [Nikita Kucherov Feature: 'I’m convinced the Canadiens will go all out'](https://www.yardbarker.com/nhl/articles/nikita_kucherov_feature_im_convinced_the_canadiens_will_go_all_out/s1_17387_44783114) — Yardbarker
-- [Canadiens Should Pursue Nikita Kucherov in Free Agency Rather Than via Trade](https://www.yardbarker.com/nhl/articles/canadiens_should_pursue_nikita_kucherov_in_free_agency_rather_than_via_trade/s1_16448_44782523) — Yardbarker
+- [Canadiens’ 2027 Free Agents: Who Stays & Who Goes?](https://www.yardbarker.com/nhl/articles/canadiens_2027_free_agents_who_stays_who_goes/s1_16448_44786484) — Yardbarker
+- [Canadiens Should Prioritize Keeping Alexander Zharovsky](https://www.yardbarker.com/nhl/articles/canadiens_should_prioritize_keeping_alexander_zharovsky/s1_16448_44786100) — Yardbarker
 
 ### Injuries & Lineup
-- [A sign in Tampa Bay to lure Nikita Kucherov to Montreal](https://www.yardbarker.com/nhl/articles/a_sign_in_tampa_bay_to_lure_nikita_kucherov_to_montreal/s1_17387_44783828) — Yardbarker
-- [Canadiens’ Alexandre Texier Out Day-To-Day With Upper-Body Injury](https://www.yardbarker.com/nhl/articles/canadiens_alexandre_texier_out_day_to_day_with_upper_body_injury/s1_14825_44783669) — Yardbarker
-
-### Prospects & Laval Rocket (AHL)
-- [Canadiens' Reilly Walsh Is Making Some Noise in Laval](https://www.yardbarker.com/nhl/articles/canadiens_reilly_walsh_is_making_some_noise_in_laval/s1_17758_44782933) — Yardbarker
-- [Michael Hage had an excellent Spengler Cup](https://www.yardbarker.com/nhl/articles/michael_hage_had_an_excellent_spengler_cup/s1_17387_44782659) — Yardbarker
+- [Alexandre Texier was absent from practice today](https://www.yardbarker.com/nhl/articles/alexandre_texier_was_absent_from_practice_today/s1_17387_44786594) — Yardbarker
 
 ### Other Habs News
-- [Canadiens’ Hutson Sets Unofficial Franchise Record to Close 2026](https://www.yardbarker.com/nhl/articles/canadiens_hutson_sets_unofficial_franchise_record_to_close_2026/s1_16448_44784124) — Yardbarker
-- [3 Things the Canadiens Did Great During 2026](https://www.yardbarker.com/nhl/articles/3_things_the_canadiens_did_great_during_2026/s1_16454_44783180) — Yardbarker
+- [Veleno Honored, the Danault-Evans Dilemma, and Premature Returns to Avoid](https://www.yardbarker.com/nhl/articles/veleno_honored_the_danault_evans_dilemma_and_premature_returns_to_avoid/s1_17387_44786293) — Yardbarker
+- ['Bye Bye 2026' Mocks the Canadiens Players and Their Love of Commercials](https://www.yardbarker.com/nhl/articles/bye_bye_2026_mocks_the_canadiens_players_and_their_love_of_commercials/s1_17387_44786058) — Yardbarker
+- [CH: Pierre Houde will provide commentary (in English) on tomorrow’s game on TSN](https://www.yardbarker.com/nhl/articles/ch_pierre_houde_will_provide_commentary_in_english_on_tomorrows_game_on_tsn/s1_17387_44785899) — Yardbarker
+- [Montreal Canadiens Make New Year’s Resolutions for 2027](https://www.yardbarker.com/nhl/articles/montreal_canadiens_make_new_years_resolutions_for_2027/s1_16448_44785775) — Yardbarker
+- [The Canadiens showed Nikita Kucherov that they can get by without him](https://www.yardbarker.com/nhl/articles/the_canadiens_showed_nikita_kucherov_that_they_can_get_by_without_him/s1_17387_44784572) — Yardbarker
+- [Lane Hutson Gives the Canadiens Something Special From the Blue Line](https://www.yardbarker.com/nhl/articles/lane_hutson_gives_the_canadiens_something_special_from_the_blue_line/s1_16454_44784558) — Yardbarker
 
 
 
